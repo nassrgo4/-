@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calculator Base Outline/Background -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M35,24 h38 a6,6 0,0,1 6,6 v48 a6,6 0,0,1 -6,6 h-38 a6,6 0,0,1 -6,-6 v-48 a6,6 0,0,1 6,-6 z" />
+    
+    <!-- Screen -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M34,29 h40 v12 h-40 z" />
+
+    <!-- Screen text/accents -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M37,33 h6 v4 h-6 z" />
+
+    <!-- Keyboard Buttons -->
+    <!-- Row 1 Left -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M35,46 h13 a2,2 0,0,1 2,2 v6 a2,2 0,0,1 -2,2 h-13 a2,2 0,0,1 -2,-2 v-6 a2,2 0,0,1 2,-2 z" />
+    <!-- Row 1 Right -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M60,46 h13 a2,2 0,0,1 2,2 v6 a2,2 0,0,1 -2,2 h-13 a2,2 0,0,1 -2,-2 v-6 a2,2 0,0,1 2,-2 z" />
+
+    <!-- Row 2 Left -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M35,59 h13 a2,2 0,0,1 2,2 v6 a2,2 0,0,1 -2,2 h-13 a2,2 0,0,1 -2,-2 v-6 a2,2 0,0,1 2,-2 z" />
+    <!-- Row 2 Right -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M60,59 h13 a2,2 0,0,1 2,2 v6 a2,2 0,0,1 -2,2 h-13 a2,2 0,0,1 -2,-2 v-6 a2,2 0,0,1 2,-2 z" />
+
+    <!-- Row 3 Long Double Button (Equals) -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M35,72 h38 a2,2 0,0,1 2,2 v4 a2,2 0,0,1 -2,2 h-38 a2,2 0,0,1 -2,-2 v-4 a2,2 0,0,1 2,-2 z" />
+</vector>
